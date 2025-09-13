@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sparky — Kid‑Friendly Homework Helper</title>
+  <meta name="description" content="Make homework feel light. Sparky gives kids gentle, step-by-step help with maths, reading, science and more — kid-safe, ad-free, and parent-approved.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial,sans-serif}
+    @keyframes floaty { 0% { transform: translateY(0) } 50% { transform: translateY(-6px) } 100% { transform: translateY(0) } }
+    @keyframes bob { 0% { transform: translateY(-3px) } 50% { transform: translateY(3px) } 100% { transform: translateY(-3px) } }
+    @keyframes twinkle { 0%,100% { opacity: .8 } 50% { opacity: .3 } }
+    .floaty { animation: floaty 3s ease-in-out infinite }
+    .bob { animation: bob 2.6s ease-in-out infinite }
+    .twinkle { animation: twinkle 2.4s ease-in-out infinite }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-rose-50 via-sky-50 to-emerald-50 text-slate-800">
+  <!-- Soft floating clouds -->
+  <div aria-hidden="true" class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+    <svg viewBox="0 0 200 100" class="absolute top-8 left-6 w-56 opacity-70">
+      <path d="M40 70c-14 0-26-10-26-24s12-24 26-24c6 0 12 2 16 5 6-10 18-17 32-17 20 0 36 14 38 32 2-1 4-1 6-1 12 0 22 9 22 21s-10 21-22 21H40z" fill="#ffffff" opacity="0.9"/>
+    </svg>
+    <svg viewBox="0 0 200 100" class="absolute top-24 right-10 w-72 opacity-60">
+      <path d="M40 70c-14 0-26-10-26-24s12-24 26-24c6 0 12 2 16 5 6-10 18-17 32-17 20 0 36 14 38 32 2-1 4-1 6-1 12 0 22 9 22 21s-10 21-22 21H40z" fill="#ffffff" opacity="0.9"/>
+    </svg>
+    <svg viewBox="0 0 200 100" class="absolute bottom-16 left-1/4 w-64 opacity-50">
+      <path d="M40 70c-14 0-26-10-26-24s12-24 26-24c6 0 12 2 16 5 6-10 18-17 32-17 20 0 36 14 38 32 2-1 4-1 6-1 12 0 22 9 22 21s-10 21-22 21H40z" fill="#ffffff" opacity="0.9"/>
+    </svg>
+  </div>
+
+  <!-- Nav -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/70 border-b border-white/60">
+    <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="h-9 w-9 rounded-2xl bg-gradient-to-tr from-pink-200 via-sky-200 to-emerald-200 flex items-center justify-center shadow-sm">
+          <span class="text-slate-700 text-sm font-bold">★</span>
+        </div>
+        <span class="font-extrabold tracking-tight">Sparky</span>
+        <span class="hidden sm:inline text-slate-500">Homework Helper</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-600">
+        <a href="#fun" class="hover:text-slate-900">Why it’s fun</a>
+        <a href="#learn" class="hover:text-slate-900">What you’ll do</a>
+        <a href="#parents" class="hover:text-slate-900">For parents</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#cta" class="rounded-xl px-4 py-2 text-sm font-semibold bg-pink-300 text-slate-800 shadow-sm hover:bg-pink-200">Let’s go!</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="mx-auto max-w-6xl px-4 pt-14 pb-16 md:pt-20 md:pb-24 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-5">
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+          Make <span class="bg-gradient-to-r from-pink-400 via-sky-400 to-emerald-400 bg-clip-text text-transparent">homework</span> feel light.
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 max-w-prose">
+          Meet <strong>Sparky</strong>—your friendly helper for maths, reading, science and more. Short steps, soft cheers, and gentle nudges. 🐘💖
+        </p>
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3">
+          <a href="#cta" class="rounded-2xl px-6 py-3 text-base font-semibold bg-sky-300 text-slate-800 shadow-sm hover:bg-sky-200">
+            Start the adventure
+          </a>
+          <a href="#learn" class="rounded-2xl px-6 py-3 text-base font-semibold border border-slate-200 bg-white/60 hover:bg-white">
+            What can I do?
+          </a>
+          <div class="text-xs text-slate-500">Kid‑safe · No ads · Easy peasy</div>
+        </div>
+        <ul class="text-slate-800 grid sm:grid-cols-2 gap-3 pt-1">
+          <li class="flex items-start gap-2"><span class="mt-0.5">🌟</span><span>Pastel stickers for every win</span></li>
+          <li class="flex items-start gap-2"><span class="mt-0.5">😊</span><span>Friendly hints for tricky bits</span></li>
+          <li class="flex items-start gap-2"><span class="mt-0.5">📚</span><span>Maths, reading, science & more</span></li>
+          <li class="flex items-start gap-2"><span class="mt-0.5">💗</span><span>Gentle reminders, no pressure</span></li>
+        </ul>
+      </div>
+
+      <!-- Artwork panel with baby elephants + balloons -->
+      <div class="relative h-[380px] md:h-[460px] rounded-3xl bg-white/70 border border-white/60 shadow-xl p-6 md:p-8 overflow-hidden">
+        <!-- Balloons -->
+        <div class="absolute -top-2 right-6 floaty">
+          <div class="flex gap-2">
+            <div class="h-8 w-6 rounded-full bg-pink-200"></div>
+            <div class="h-10 w-7 rounded-full bg-sky-200"></div>
+            <div class="h-7 w-5 rounded-full bg-emerald-200"></div>
+          </div>
+        </div>
+        <!-- Hill -->
+        <div class="absolute bottom-0 left-0 right-0 h-28 bg-gradient-to-t from-emerald-100/80 to-transparent"></div>
+        <!-- Elephant 1 -->
+        <div class="absolute bottom-4 left-4 bob">
+          <svg viewBox="0 0 220 140" class="w-44" role="img" aria-label="Cute baby elephant">
+            <defs>
+              <radialGradient id="ear1" cx="50%" cy="50%" r="70%">
+                <stop offset="0%" stop-color="#FADCE7" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#FADCE7" stop-opacity="0.3"/>
+              </radialGradient>
+              <linearGradient id="body1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#B7D6F2" stop-opacity="0.95"/>
+                <stop offset="100%" stop-color="#B7D6F2" stop-opacity="0.75"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="110" cy="78" rx="70" ry="45" fill="url(#body1)"/>
+            <circle cx="60" cy="64" r="34" fill="url(#body1)"/>
+            <ellipse cx="40" cy="70" rx="22" ry="26" fill="url(#ear1)"/>
+            <path d="M72 74c22 6 30 14 30 22 0 9-8 16-20 10 8 4 18 1 18-8 0-9-8-15-28-24z" fill="#B7D6F2" opacity="0.9"/>
+            <g fill="#B7D6F2" opacity="0.95">
+              <rect x="120" y="98" width="18" height="22" rx="6"/>
+              <rect x="88" y="98" width="18" height="22" rx="6"/>
+              <rect x="56" y="98" width="16" height="22" rx="6"/>
+            </g>
+            <circle cx="68" cy="60" r="4" fill="#2d3a3a"/>
+            <circle cx="55" cy="74" r="5" fill="#F8B4C6" opacity="0.7"/>
+            <path d="M176 78c14 8 18 14 8 16" stroke="#B7D6F2" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <circle cx="186" cy="96" r="4" fill="#B7D6F2"/>
+          </svg>
+        </div>
+        <!-- Elephant 2 (flipped) -->
+        <div class="absolute bottom-6 right-6" style="transform: scaleX(-1)">
+          <svg viewBox="0 0 220 140" class="w-40 bob" role="img" aria-label="Cute baby elephant">
+            <defs>
+              <radialGradient id="ear2" cx="50%" cy="50%" r="70%">
+                <stop offset="0%" stop-color="#FBE7C6" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#FBE7C6" stop-opacity="0.3"/>
+              </radialGradient>
+              <linearGradient id="body2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#CDE7D8" stop-opacity="0.95"/>
+                <stop offset="100%" stop-color="#CDE7D8" stop-opacity="0.75"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="110" cy="78" rx="70" ry="45" fill="url(#body2)"/>
+            <circle cx="60" cy="64" r="34" fill="url(#body2)"/>
+            <ellipse cx="40" cy="70" rx="22" ry="26" fill="url(#ear2)"/>
+            <path d="M72 74c22 6 30 14 30 22 0 9-8 16-20 10 8 4 18 1 18-8 0-9-8-15-28-24z" fill="#CDE7D8" opacity="0.9"/>
+            <g fill="#CDE7D8" opacity="0.95">
+              <rect x="120" y="98" width="18" height="22" rx="6"/>
+              <rect x="88" y="98" width="18" height="22" rx="6"/>
+              <rect x="56" y="98" width="16" height="22" rx="6"/>
+            </g>
+            <circle cx="68" cy="60" r="4" fill="#2d3a3a"/>
+            <circle cx="55" cy="74" r="5" fill="#F8B4C6" opacity="0.7"/>
+            <path d="M176 78c14 8 18 14 8 16" stroke="#CDE7D8" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <circle cx="186" cy="96" r="4" fill="#CDE7D8"/>
+          </svg>
+        </div>
+        <!-- Tiny twinkling stars -->
+        <div class="absolute top-6 left-6 twinkle text-pink-300">✦</div>
+        <div class="absolute top-10 left-16 twinkle" style="color:#86efac">✦</div>
+        <div class="absolute top-14 left-8 twinkle" style="color:#7dd3fc">✦</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why it’s fun -->
+  <section id="fun" class="py-16 md:py-20 bg-white/70 border-y border-white/60">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-3 gap-6">
+      <div class="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="text-sky-400 text-xl">🌟</div>
+        <h3 class="mt-3 font-bold text-lg">Collect gentle rewards</h3>
+        <p class="mt-2 text-slate-600">Soft pastel badges & stickers to celebrate every try.</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="text-emerald-400 text-xl">😊</div>
+        <h3 class="mt-3 font-bold text-lg">Kind, friendly hints</h3>
+        <p class="mt-2 text-slate-600">Short nudges that make the next step obvious.</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="text-pink-400 text-xl">📚</div>
+        <h3 class="mt-3 font-bold text-lg">Pick your own path</h3>
+        <p class="mt-2 text-slate-600">Maths, reading, science—choose what you need today.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What you’ll do -->
+  <section id="learn" class="py-16 md:py-20">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-4">
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">How Sparky helps you shine</h2>
+        <ul class="space-y-3 text-slate-800">
+          <li class="flex items-start gap-3"><span>✨</span><span>Short, simple steps that make sense</span></li>
+          <li class="flex items-start gap-3"><span>🧩</span><span>Examples you can copy and try</span></li>
+          <li class="flex items-start gap-3"><span>🎉</span><span>High‑fives when you finish</span></li>
+        </ul>
+        <div class="flex gap-3 pt-2">
+          <a href="#cta" class="rounded-2xl px-5 py-3 font-semibold bg-emerald-300 text-slate-800 shadow-sm hover:bg-emerald-200">Play with Sparky</a>
+          <a href="#parents" class="rounded-2xl px-5 py-3 font-semibold border border-slate-200 bg-white/60 hover:bg-white">For grown‑ups</a>
+        </div>
+      </div>
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-full bg-gradient-to-tr from-pink-200 via-sky-200 to-emerald-200"></div>
+          <div class="text-sm">
+            <div class="font-semibold">Ari · Year 3</div>
+            <div class="text-slate-500">“Sparky helps me finish faster!”</div>
+          </div>
+        </div>
+        <p class="mt-4 text-slate-700 text-lg leading-relaxed">
+          “I got three stickers today! The reading steps were easy and fun.”
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parents -->
+  <section id="parents" class="py-16 md:py-20 bg-slate-50/80 border-y border-white/60">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-3 gap-6">
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div class="text-emerald-400 text-xl">🛡️</div>
+        <h3 class="mt-3 font-semibold">Safe & ad‑free</h3>
+        <p class="mt-2 text-slate-600">A calm learning space—no pop‑ups, no distractions.</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div class="text-pink-400 text-xl">💗</div>
+        <h3 class="mt-3 font-semibold">Builds confidence</h3>
+        <p class="mt-2 text-slate-600">Encourages independence with gentle support.</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div class="text-sky-400 text-xl">🎒</div>
+        <h3 class="mt-3 font-semibold">Designed with teachers</h3>
+        <p class="mt-2 text-slate-600">Short, child‑friendly steps that actually stick.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section id="cta" class="py-16 md:py-20">
+    <div class="mx-auto max-w-4xl px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Ready to team up with Sparky?</h2>
+      <p class="mt-4 text-slate-700 text-lg">Let’s make homework calm, quick, and kinda fun. 🐘✨</p>
+      <div class="mt-6 flex flex-col sm:flex-row justify-center gap-3">
+        <a href="#" class="rounded-2xl px-6 py-3 text-base font-semibold bg-pink-300 text-slate-800 shadow-sm hover:bg-pink-200">Start free</a>
+        <a href="#parents" class="rounded-2xl px-6 py-3 text-base font-semibold border border-slate-200 bg-white/60 hover:bg-white">Info for parents</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-white/60 text-sm text-slate-500">
+    <div class="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <div class="h-7 w-7 rounded-xl bg-gradient-to-tr from-pink-200 via-sky-200 to-emerald-200 flex items-center justify-center"><span class="text-slate-700 text-xs font-bold">★</span></div>
+        <span class="font-medium text-slate-700">Sparky • Homework Helper</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#" class="hover:text-slate-700">Privacy</a>
+        <a href="#" class="hover:text-slate-700">Terms</a>
+        <a href="#" class="hover:text-slate-700">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
